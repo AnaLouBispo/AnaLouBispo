@@ -1,4 +1,4 @@
-<img width="2880" height="920" alt="github-header-banner" src="https://github.com/user-attachments/assets/6599e554-65f9-4e1f-8165-53c81017062f" />
+<img width="2880" height="920" alt="github-header-banner (1)" src="https://github.com/user-attachments/assets/2166b0ac-3abc-4c4f-afd1-1426294a1054" />
 
 
 <h2 align="left"> ★ About Me </h2>
