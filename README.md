@@ -45,9 +45,9 @@
     </td>
   </tr>
 </table>
----
 
-<h2 align="left">☺︎ Find me elsewhere</h2>
+
+<h2 align="left"> Find me elsewhere</h2>
 
 <p align="left">
   <a href="https://www.linkedin.com/in/ana-beatriz-loureiro-bispo-889a8b257/" target="_blank">
