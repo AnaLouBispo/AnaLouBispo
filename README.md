@@ -20,7 +20,7 @@
     <td width="35%" align="center" valign="middle">
       <img alt="coding aesthetic" width="100%" src="https://i.pinimg.com/originals/e0/c4/77/e0c4772078ab66cbb82d345dd1c97e26.gif"/>
       <br>
-      <h3>𖥔 ݁ ˖ִ ࣪⚝₊ ⊹˚</h3>
+      <h3></h3>
       <i></i>
     </td>
     <td width="65%" valign="middle">
