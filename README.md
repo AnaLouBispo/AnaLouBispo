@@ -1,7 +1,4 @@
-![headerAB](https://github.com/user-attachments/assets/f46bca08-f5c2-47e5-886a-2da26e05bed2)
-
-
-
+<img width="2880" height="920" alt="github-header-banner" src="https://github.com/user-attachments/assets/6599e554-65f9-4e1f-8165-53c81017062f" />
 
 
 <h2 align="left"> ★ About Me </h2>
