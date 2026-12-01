@@ -18,12 +18,11 @@
 <div align="center">
   <img alt="coding gif" height="180em" src="https://i.pinimg.com/originals/84/0a/c1/840ac1a5eef2c7abcaca3e4757db48e9.gif"/>
   <h3>𖥔 ݁ ˖ִ ࣪⚝₊ ⊹˚</h3>
-  <p><i>while (learning) { keepBuilding(); }</i></p>
 </div>
 
 ---
 
-<h2 align="left">⌘ Tech stack</h2>
+<h2 align="left">⌕ Tech stack</h2>
 
 <p align="left">
   <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" title="Java"/>
@@ -34,7 +33,7 @@
   <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" title="Node.js"/>
 </p>
 
-<h2 align="left">⌘ Tools & databases</h2>
+<h2 align="left">⌕ Tools & databases</h2>
 
 <p align="left">
   <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" title="VS Code"/>
@@ -47,7 +46,7 @@
 
 ---
 
-<h2 align="left">𖠋 Find me elsewhere</h2>
+<h2 align="left">☺︎ Find me elsewhere</h2>
 
 <p align="left">
   <a href="https://www.linkedin.com/in/ana-beatriz-loureiro-bispo-889a8b257/" target="_blank">
@@ -55,6 +54,3 @@
   </a>
 </p>
 
-<p align="center">
-  <i>From CRUDs to system design. Still compiling...</i>
-</p>
