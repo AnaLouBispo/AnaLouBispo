@@ -16,7 +16,7 @@
 ---
 
 <div align="center">
-  <img alt="coding gif" height="180em" src="https://i.pinimg.com/originals/84/0a/c1/840ac1a5eef2c7abcaca3e4757db48e9.gif"/>
+  <img alt="coding gif" height="180em" src="https://i.pinimg.com/736x/96/6e/3a/966e3acd820a57ae486e984b4adc17a3.jpg"/>
   <h3>𖥔 ݁ ˖ִ ࣪⚝₊ ⊹˚</h3>
 </div>
 
